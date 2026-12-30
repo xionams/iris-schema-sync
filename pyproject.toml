@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iris-schema-sync"
+version = "1.0.0"
+description = "Compare the SQL schemas of two InterSystems IRIS servers and bring one in line with the other"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Zion Amsalem" }]
+requires-python = ">=3.9"
+dependencies = ["intersystems-irispython>=5.0"]
+
+[project.urls]
+Repository = "https://github.com/xionams/iris-schema-sync"
+
+[project.scripts]
+iris-schema-sync = "schema_sync:main"
+
+[tool.setuptools]
+py-modules = ["schema_sync"]

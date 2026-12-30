@@ -1,0 +1,14 @@
+# Two IRIS servers for the demo and the tests. Demo passwords: never use this file for real data.
+x-iris: &iris
+  build: demo
+  healthcheck:
+    test: iris list | grep -q running
+    interval: 5s
+    retries: 30
+services:
+  source:
+    <<: *iris
+    ports: ["127.0.0.1:11972:1972"]
+  target:
+    <<: *iris
+    ports: ["127.0.0.1:11973:1972"]
