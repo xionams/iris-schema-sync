@@ -1,0 +1,6 @@
+__pycache__/
+sync.sql
+report.html
+*.egg-info/
+build/
+dist/
